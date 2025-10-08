@@ -1,0 +1,18 @@
+
+<!doctype html>
+<html lang="pl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MAIK Course</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="site-header"><div class="container"><div class="brand">MAIK <span class="tag">The Best Profession</span></div><div class="controls"><button id="backBtn" class="btn">Back</button><button id="langToggle" class="btn">EN</button></div></div></header>
+<main class="container course-main">
+  <aside class="sidebar" id="sidebar"></aside>
+  <section class="content" id="content"><div id="lvlHeader"></div><div id="moduleArea"></div></section>
+</main>
+
+<div id="lessonModal" class="modal" aria-hidden="true"><div class="modal-content"><button class="modal-close" onclick="closeModal()">✕</button><h3 id="modalTitle"></h3><div id="modalMedia"></div><div id="modalText"></div><div id="videoContainer"></div><div id="attachments"></div><div id="steps"></div><div id="materials_table"></div><div class="modal-actions"><button class="btn primary" id="openQuizBtn">Otwórz quiz</button><button class="btn ghost" onclick="closeModal()">Zamknij</button></div></div></div>
+
+<div id="quizModal" class="modal" aria-hidden="true"><div class="modal-content"><button class="modal-close" onclick="closeQuiz()">✕</button><h3 id="quizTitle"></h3><div id="quizBody"></div><div class="modal-actions"><button class="btn primary" id="submitQuizBtn">Sprawdź</button><button class="btn ghost" onclick="closeQuiz()">Zamknij</button></div></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
